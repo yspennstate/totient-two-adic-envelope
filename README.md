@@ -1,5 +1,7 @@
 # The largest totient ratio with prescribed 2-adic valuation
 
+The paper: [main.pdf](paper/main.pdf)
+
 Code for the paper "The largest totient ratio with prescribed 2-adic valuation" (Y. Shmalo).
 
 For s >= 0 let M(s) be the largest value of n/phi(n) over the integers n with v_2(phi(n)) = s. The paper shows that M(s) is twice the optimum of a knapsack problem over the odd primes, and that, with L = log s, M(s)/e^gamma = L + log L - C + (log L - kappa)/L + O((log L)^2/L^2).
