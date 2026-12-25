@@ -1,5 +1,7 @@
 # The largest totient ratio with prescribed 2-adic valuation
 
+Zenodo: [doi:10.5281/zenodo.24708041](https://doi.org/10.5281/zenodo.24708041) (all versions).
+
 The paper: [main.pdf](paper/main.pdf)
 
 Code for the paper "The largest totient ratio with prescribed 2-adic valuation" (Y. Shmalo).
